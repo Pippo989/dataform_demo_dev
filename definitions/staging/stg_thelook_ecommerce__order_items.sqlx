@@ -24,7 +24,7 @@ config {
 
 SELECT 
   id,
-  order_id,
+  order_id As order,
   user_id,
   product_id,
   inventory_item_id,
